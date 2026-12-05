@@ -31,7 +31,7 @@ Everything in `SKILL.md` is organized into four pillars that run as one system:
 
 - **SEO** — a keyword feasibility test that stops you wasting posts, striking-distance mining, a weekly internal-linking program, backlinks with zero budget (including the Bing backlink-gap method), technical hygiene, GEO/AI-search citation tactics, and core-update survival rules.
 - **Content writing** — the topic-cluster system, a post template that answers first and proves it, title rules backed by real headline research, the WHO–HOW–WHY trust gate, and an anti-AI-template editing pass that keeps AI-assisted content from reading like AI slop.
-- **Website analysis & audit** — a technical audit checklist, how to actually read Search Console (Discovered vs. Crawled–not-indexed mean *opposite* things), queryURL cannibalization analysis, and competitor gap analysis.
+- **Website analysis & audit** — a technical audit checklist, how to actually read Search Console (Discovered vs. Crawled–not-indexed mean *opposite* things), query-to-URL cannibalization analysis, and competitor gap analysis.
 - **Traffic growth** — free tools as traffic magnets, $0 distribution discipline, multi-channel entity building, and conversion/CRO basics so traffic turns into signups, downloads, and revenue.
 
 ## Quick start
