@@ -18,7 +18,7 @@ This repository is **`seo-content-traffic-playbook`**: a platform-neutral SEO/co
 
 This playbook is a living document. When a measured result, an official documentation change, or a field-tested practitioner lesson earns a place:
 
-1. **Append or amend the relevant section of `SKILL.md`** — keep the existing structure (pillar → numbered section). Write the lesson as a *procedure or a check*, not an opinion.
+1. **Append or amend the relevant section of `SKILL.md`** — keep the existing structure (pillar numbered section). Write the lesson as a *procedure or a check*, not an opinion.
 2. **Keep it general.** No project-specific data: no site names, no private analytics numbers, no internal tooling or schedules. Rewrite every lesson into its general principle.
 3. **Date-stamp** anything that can go stale, and note the source type (measured on a live site / official docs / practitioner community).
 4. **Add a `CHANGELOG.md` entry** — dated, one or two lines per change — in the same commit.

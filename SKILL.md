@@ -69,13 +69,13 @@ Internal links are the most underrated free lever in SEO — and the one everyon
 - **Never edit or fabricate content to force a link in** — only link from passages that genuinely relate.
 
 **Architecture**
-- Link in a **silo**: pillar → satellites → back to pillar, not random cross-linking.
+- Link in a **silo**: pillar satellites back to pillar, not random cross-linking.
 - Hunt **orphan pages** (no internal links in) every pass: link them properly or remove them.
 - Keep a **change log** for every pass: date, source URL, anchor text, target URL, target keyword + its position at edit time. This makes changes reversible and their effect measurable in later weeks.
 
 ### 1.4 Backlinks without a budget
 
-- **Mine the gap with Bing Webmaster Tools.** Open Bing Webmaster Tools → **Backlinks → "Backlinks to any site"**. Enter **two competitor URLs per round** and read who links to them but not to you: a free, unlimited list of sites that already link to products like yours. Filter out low-quality AI directories and social domains. **Rotate competitor pairs** to keep surfacing new sources. (Caveat: Bing's link index is smaller than premium tools' — the lists are shorter, but free and unlimited.)
+- **Mine the gap with Bing Webmaster Tools.** Open Bing Webmaster Tools **Backlinks "Backlinks to any site"**. Enter **two competitor URLs per round** and read who links to them but not to you: a free, unlimited list of sites that already link to products like yours. Filter out low-quality AI directories and social domains. **Rotate competitor pairs** to keep surfacing new sources. (Caveat: Bing's link index is smaller than premium tools' — the lists are shorter, but free and unlimited.)
 - **Free only, real audiences first.** Prioritize editorial sites, communities, and directories with actual readers over pure listing farms. Pace: **2–3 sources per week**, each with unique, source-specific listing copy.
 - **Never pay for a listing. Never trade a homepage badge for a listing. Never buy links or use PBNs.** Sources that demand any of these get logged as "blocked" and skipped, permanently.
 - **Backlinks are not a prerequisite.** There are documented cases of new sites earning orders with zero backlinks on content + experience alone. Useful tools earn natural links; treat link work as a slow background process, not the main quest.
@@ -127,7 +127,7 @@ GEO is not a separate discipline; it is SEO read by machines that answer instead
 - **What survives:** a single focused site, AI-assisted but with a **tight human quality-control layer** (verification, first-hand detail, anti-template editing — see Pillar 2), can run for years and monetize late (meaningful revenue often only at month 12–24). The risk variable is **replication scale and sameness**, not AI use itself.
 - **The "rise–hold–vanish" cycle is a known pattern**, not automatically a penalty: top positions after 2–3 months, held 3–4 weeks, then a drop. Don't panic-edit. Track for several weeks; audit search intent and user behavior instead.
 - **During a rollout:** freeze template-wide changes. Take a **14-day baseline before** the update. Wait **at least one full week after the rollout completes** before judging impact, then compare the week after against the week before the update *started*.
-- **Calibrate the response to the drop:** a small slip (position 2→4) needs no aggressive action; a large drop (4→29) warrants a whole-site self-assessment. After fixing, allow days to months for effects. If the anomaly looks systemic and your own site checks out, use the feedback channel in Search Console — it's for reporting systemic update issues, not per-URL appeals.
+- **Calibrate the response to the drop:** a small slip (position 24) needs no aggressive action; a large drop (429) warrants a whole-site self-assessment. After fixing, allow days to months for effects. If the anomaly looks systemic and your own site checks out, use the feedback channel in Search Console — it's for reporting systemic update issues, not per-URL appeals.
 
 ---
 
@@ -182,7 +182,7 @@ AI-written content fails by *pattern*, not by sentence. After drafting, edit the
 1. **First-hand quota:** at least **2 first-hand details** per post — a specific output, a measured number, a real error encountered and how it was fixed, a concrete version/limit fact.
 2. **Delete filler on sight:** "in today's digital age", "it cannot be denied", empty ceremonial openings and closings that carry no information.
 3. **Break the mold between posts:** vary length, opening move, examples, and section structure across posts — *including title patterns and URL slugs*. Three posts from one mold is the fingerprint updates sweep for.
-4. **Re-verify every technical claim** (does the command run? is the limit still right?). One wrong detail → fix it or cut it.
+4. **Re-verify every technical claim** (does the command run? is the limit still right?). One wrong detail fix it or cut it.
 5. **The swap test:** read each paragraph and ask — *would this stay true if I swapped my product's name for any competitor's?* If yes, it's too generic: rewrite it with specifics or delete it.
 6. **Benchmark the format** of 1–2 top-ranking competitors for the same topic (length, real screenshots, structure, internal links). Your post must at least match that format bar; real screenshots and first-hand detail are the two signals that most separate survivors from swept sites.
 7. **Images:** 1–3 **real screenshots of actual UI/output**, placed at the exact step they illustrate, each with **one descriptive caption line** underneath. No decorative diagrams, no AI illustrations, no stock. Verify every image URL actually loads before publishing.
@@ -232,11 +232,11 @@ Run this audit on a recurring cadence and after any rebuild, migration, or traff
 - Third-party SEO tools can diverge wildly from reality (their scraped datasets have shrunk dramatically under anti-scraper enforcement), and even Search Console has had data gaps that are **never backfilled**. Cross-check every conclusion against Search Console *and* real traffic; never act on one tool or one chart.
 - Analytics geography is an IP estimate: VPNs, proxies, and datacenter IPs skew it badly, and some fast in-and-out visits are AI assistants fetching your page to answer someone. **Never block by country on a label alone**; if blocking is unavoidable, work from server logs (request patterns, frequency) and cloud ASNs, sparing verified bots.
 
-### 3.3 Cannibalization analysis (query → URL)
+### 3.3 Cannibalization analysis (query-to-URL)
 
 A blog post can quietly steal the exact query your money page should rank for.
 
-1. In Search Console, export **query → landing page pairs**.
+1. In Search Console, export **query landing page pairs**.
 2. Flag any *money query* (transactional intent) split across 2+ of your own URLs.
 3. Fix by **consolidating signals**, not by writing more content: point internal links at the intended winner, sharpen the winner's intent match, differentiate or merge the competing page.
 4. Recheck in the next weekly review — did the intended URL consolidate the query?
@@ -256,7 +256,7 @@ A blog post can quietly steal the exact query your money page should rank for.
 - **Pick 1–2 audiences where you have a real advantage and go deep** before broadening. Head keywords live on product landing pages; long-tail lives on specific problem/integration content. Never assume long-tail means easy, or that it carries buying intent.
 - **Three-layer structure:** category/navigation pages to route, product landings to convert, docs to explain in depth. Split out a separate landing for a feature or use case **only** when real search demand *and* enough unique useful content exist — otherwise it's thin programmatic SEO.
 - **Tutorials meet a hard bar or don't ship:** runnable code/steps, a troubleshooting section, and a clear path to trying the product.
-- **Measure content by the funnel**, not traffic: organic → signup/trial → *successful first use* → paid → retained. A post with modest traffic and high successful-use rate beats a viral post that converts nobody.
+- **Measure content by the funnel**, not traffic: organic → signup/trial → successful first use → paid → retained. A post with modest traffic and high successful-use rate beats a viral post that converts nobody.
 - **Remove trial friction.** Skilled users won't invest configuration time in a tool they can't test freely; a frictionless free trial is a growth feature, and seeding helpfully in the communities where your users actually ask questions brings real users faster than SEO alone in the early months.
 
 ### 3.6 The weekly review loop
@@ -286,7 +286,7 @@ The single strongest pattern in organic growth: **one genuinely useful free tool
 
 ### 4.3 Conversion & CRO basics
 
-- **Define the conversion** for your site (signup, download, successful first use) and measure the flow **CTA → conversion** in analytics. Traffic without a conversion path is a vanity metric.
+- **Define the conversion** for your site (signup, download, successful first use) and measure the flow **CTA conversion** in analytics. Traffic without a conversion path is a vanity metric.
 - **Money pages must be complete in themselves:** full explanation, FAQ, decision help (comparisons, requirements, honest limits). Satellites and internal links cannot rescue an empty shell of a landing page — money pages rank when they match transactional intent on their own merits.
 - **One experiment at a time**, with a baseline recorded before you change anything (2–4 weeks of baseline for anything revenue-related).
 - **Scale expectations honestly:** before a few thousand monthly pageviews, fine-tuning monetization is nearly meaningless — *growing traffic is the monetization strategy*. If you run ads: revenue follows audience geography and niche far more than placement tweaks; a typical small site earns very little until traffic is large, and meaningful income is often a month 12–24 outcome.

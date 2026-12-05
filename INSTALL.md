@@ -22,14 +22,14 @@ Claude Code loads personal skills from `~/.claude/skills/` and project skills fr
 
 1. Clone this repo (see above) or download `SKILL.md`.
 2. Create the skill folder:
-   ```bash
-   mkdir -p ~/.claude/skills/seo-content-traffic-playbook
-   ```
+```bash
+mkdir -p ~/.claude/skills/seo-content-traffic-playbook
+```
 3. Copy the skill file in:
-   ```bash
-   cp seo-content-traffic-playbook/SKILL.md ~/.claude/skills/seo-content-traffic-playbook/SKILL.md
-   ```
-   (Or clone the repo directly into that folder — then updates are just `git pull`.)
+```bash
+cp seo-content-traffic-playbook/SKILL.md ~/.claude/skills/seo-content-traffic-playbook/SKILL.md
+```
+(Or clone the repo directly into that folder — then updates are just `git pull`.)
 4. Start Claude Code and ask for SEO work, e.g. *"Run this week's internal-link pass using the seo-content-traffic-playbook skill."*
 
 **Project skill (only inside one project):**
@@ -61,7 +61,7 @@ Codex reads **`AGENTS.md`** files for standing instructions. Two ways to wire th
 
 1. Clone this repo inside or next to your workspace.
 2. Add one line to your workspace `AGENTS.md`:
-   > Before any SEO, content, audit, or traffic work, read `seo-content-traffic-playbook/SKILL.md` and follow it.
+> Before any SEO, content, audit, or traffic work, read `seo-content-traffic-playbook/SKILL.md` and follow it.
 3. At the start of an SEO session, remind Codex once: *"Load the playbook first."*
 
 ## Google Antigravity
@@ -70,9 +70,9 @@ Antigravity agents follow **workspace rules**. Give the playbook rule status:
 
 1. In your workspace, create the rules folder if it doesn't exist: `.agent/rules/`
 2. Copy the skill in as a rule file:
-   ```bash
-   cp seo-content-traffic-playbook/SKILL.md .agent/rules/seo-content-traffic-playbook.md
-   ```
+```bash
+cp seo-content-traffic-playbook/SKILL.md .agent/rules/seo-content-traffic-playbook.md
+```
 3. Alternatively (or additionally), reference it from your workspace instructions: *"For SEO/content/audit/traffic tasks, follow `.agent/rules/seo-content-traffic-playbook.md`."*
 4. Ask for an SEO task — the agent will load the rule for matching work.
 

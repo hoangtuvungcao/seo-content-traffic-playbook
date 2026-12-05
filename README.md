@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="assets/cover.png" alt="seo-content-traffic-playbook" width="100%">
+<img src="assets/cover.png" alt="seo-content-traffic-playbook" width="100%">
 </p>
 
 <h1 align="center">seo-content-traffic-playbook</h1>
 
 <p align="center">
-  <strong>The complete, continuously-updated playbook for SEO, content, website analysis and traffic growth — built for AI agents and the humans who direct them.</strong>
+<strong>The complete, continuously-updated playbook for SEO, content, website analysis and traffic growth — built for AI agents and the humans who direct them.</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT">
-  <img src="https://img.shields.io/badge/Format-SKILL.md-blue" alt="Format: SKILL.md">
-  <img src="https://img.shields.io/badge/Updated-2026-brightgreen" alt="Updated 2026">
-  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
+<img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT">
+<img src="https://img.shields.io/badge/Format-SKILL.md-blue" alt="Format: SKILL.md">
+<img src="https://img.shields.io/badge/Updated-2026-brightgreen" alt="Updated 2026">
+<img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
 </p>
 
 ---
@@ -29,17 +29,17 @@ If you run a small website — a product, a tool, a blog, a niche business — a
 
 Everything in `SKILL.md` is organized into four pillars that run as one system:
 
-- 🔍 **SEO** — a keyword feasibility test that stops you wasting posts, striking-distance mining, a weekly internal-linking program, backlinks with zero budget (including the Bing backlink-gap method), technical hygiene, GEO/AI-search citation tactics, and core-update survival rules.
-- ✍️ **Content writing** — the topic-cluster system, a post template that answers first and proves it, title rules backed by real headline research, the WHO–HOW–WHY trust gate, and an anti-AI-template editing pass that keeps AI-assisted content from reading like AI slop.
-- 📊 **Website analysis & audit** — a technical audit checklist, how to actually read Search Console (Discovered vs. Crawled–not-indexed mean *opposite* things), query→URL cannibalization analysis, and competitor gap analysis.
-- 🚀 **Traffic growth** — free tools as traffic magnets, $0 distribution discipline, multi-channel entity building, and conversion/CRO basics so traffic turns into signups, downloads, and revenue.
+- **SEO** — a keyword feasibility test that stops you wasting posts, striking-distance mining, a weekly internal-linking program, backlinks with zero budget (including the Bing backlink-gap method), technical hygiene, GEO/AI-search citation tactics, and core-update survival rules.
+- **Content writing** — the topic-cluster system, a post template that answers first and proves it, title rules backed by real headline research, the WHO–HOW–WHY trust gate, and an anti-AI-template editing pass that keeps AI-assisted content from reading like AI slop.
+- **Website analysis & audit** — a technical audit checklist, how to actually read Search Console (Discovered vs. Crawled–not-indexed mean *opposite* things), queryURL cannibalization analysis, and competitor gap analysis.
+- **Traffic growth** — free tools as traffic magnets, $0 distribution discipline, multi-channel entity building, and conversion/CRO basics so traffic turns into signups, downloads, and revenue.
 
 ## Quick start
 
 1. **Clone the repo** (or download `SKILL.md` — that's the whole product):
-   ```bash
-   git clone https://github.com/hoangtuvungcao/seo-content-traffic-playbook.git
-   ```
+```bash
+git clone https://github.com/hoangtuvungcao/seo-content-traffic-playbook.git
+```
 2. **Install it for your agent** — every major agent platform has a way to load a skill/rules file. See **[INSTALL.md](INSTALL.md)** for your platform.
 3. **Point your agent at a task**: "Using the seo-content-traffic-playbook skill, run this week's internal-link pass on my site." The playbook contains the full procedure, the hard rules, and the checklists.
 
