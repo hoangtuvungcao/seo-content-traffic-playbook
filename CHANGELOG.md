@@ -1,0 +1,16 @@
+# Changelog
+
+All notable changes to the **seo-content-traffic-playbook** skill are recorded here, newest first. The playbook is a living document: lessons earned in live operations are distilled into `SKILL.md` and logged here in the same update.
+
+## [1.0.0] — 2026-12-06
+
+**First public release.**
+
+- Complete playbook across the four pillars:
+  - **SEO** — keyword feasibility test (long-tail shape, difficulty, manual page-1 check), striking-distance patching, the weekly internal-linking program, zero-budget backlinks including the Bing Webmaster Tools backlink-gap method, technical hygiene (404s/sitemaps, bot & agent access, back-button hijacking, SSR for tool pages), GEO/AI-search citation tactics, and core-update survival rules.
+  - **Content writing** — topic-cluster system, the answer-first post template, evidence-based title rules, the WHO–HOW–WHY trust gate, and the anti-AI-template editing pass.
+  - **Website analysis & audit** — technical audit checklist, Search Console reading (Discovered vs. Crawled–not-indexed, ranking dance, query-group measurement), query→URL cannibalization analysis, competitor gap analysis, and the weekly review loop.
+  - **Traffic growth** — free tools as traffic magnets, $0 distribution discipline, multi-channel entity building, CRO basics, and invalid-traffic hygiene for ad-supported sites.
+- Distilled from a live SEO operation (daily publishing, weekly Search Console reviews, continuous practitioner-community research) and cross-checked against official Google/Bing documentation. All project-specific details removed; every lesson rewritten as a general principle.
+- `INSTALL.md` added: installation for Claude Code, Claude.ai, OpenAI Codex, Google Antigravity, Cursor, Windsurf, GitHub Copilot, Gemini CLI, and plain LLM chat.
+- Licensed under MIT.
