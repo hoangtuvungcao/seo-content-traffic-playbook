@@ -2,6 +2,10 @@
 
 All notable changes to the **seo-content-traffic-playbook** skill are recorded here, newest first. The playbook is a living document: lessons earned in live operations are distilled into `SKILL.md` and logged here in the same update.
 
+## [1.1.0] — 2026-12-06
+
+- New rule in §2.4: publish a public editorial-process page disclosing authorship responsibility, the verification process, and AI's assistive role — transparency as a trust signal (practitioner-community lesson).
+
 ## [1.0.1] — 2026-12-06
 
 - Presentation pass: removed decorative icons throughout for a clean, professional tone; cover image and repository topics added.

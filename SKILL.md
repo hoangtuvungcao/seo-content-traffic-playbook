@@ -174,6 +174,7 @@ Before any post ships, it must answer all three of Google's self-assessment ques
 - **WHO made this?** Content is never anonymous: a named author, reachable and linked to an About page where readers can learn more. No byline field in your CMS? Put a byline line at the end of the post.
 - **HOW was it made?** There must be research, verification, and first-hand experience behind it: real runs, real screenshots, real numbers. AI may draft; a human-verified process controls quality. When it's natural, say how it was verified in the post itself ("tested with version X on…").
 - **WHY does it exist?** — the most important question. It exists to help a reader solve their problem. If the honest answer is "to add another URL", kill the topic. The keyword feasibility test (§1.1) is this gate's enforcement mechanism.
+- **Publish an editorial-process page.** Give the site one public page that states who is responsible for the content, how pieces are verified before publishing, and AI's real role (assistance with drafting/editing — the named author owns and verifies the result). Search engines can detect AI involvement regardless; voluntary transparency is a trust signal, and it costs one page. Everything you publish must be consistent with what that page claims. (Practitioner-community lesson, 2026-12.)
 
 ### 2.5 The anti-AI-template editing pass (mandatory before publishing)
 
