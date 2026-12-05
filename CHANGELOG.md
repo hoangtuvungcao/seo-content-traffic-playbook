@@ -2,6 +2,10 @@
 
 All notable changes to the **seo-content-traffic-playbook** skill are recorded here, newest first. The playbook is a living document: lessons earned in live operations are distilled into `SKILL.md` and logged here in the same update.
 
+## [1.1.1] — 2026-12-06
+
+- Correction to the §2.4 editorial-policy rule: the page is optional and not a ranking factor (trust/E-E-A-T and ad-review value); search engines penalize scaled low-quality content, not AI authorship; and the disclosure must describe the real workflow, including automation — a false "AI only assists" claim is itself a negative signal.
+
 ## [1.1.0] — 2026-12-06
 
 - New rule in §2.4: publish a public editorial-process page disclosing authorship responsibility, the verification process, and AI's assistive role — transparency as a trust signal (practitioner-community lesson).
