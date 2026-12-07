@@ -225,12 +225,14 @@ Run this audit on a recurring cadence and after any rebuild, migration, or traff
 
 **States that fool people:**
 - **Indexed but not shown:** a page can be indexed and hold real positions in Search Console while a manual search doesn't surface it (it appears when you search the exact URL). Never conclude "deindexed" from a manual search.
+- **Fix-validation status is not the indexing outcome:** a validation run can report failure while the indexed-page count still jumps sharply (observed on a live site, Dec 2026: validation failed, indexed pages went from 0 to 78 in the same window). Judge indexing by the actual indexed count and the per-reason breakdown, not by whether validation passed.
 - **Ranking dance:** Google rotates new pages to gather behavior data (CTR, dwell time, pogo-sticking). A drop a few days after a rise is data collection, not a verdict. Don't edit in response; wait and improve the experience.
 - **One observation proves nothing:** seeing your page "at #1" in your own browser after an edit is a single personalized observation. Confirm in Search Console filtered by **URL + query + country + device over 28 days**, then leave the change alone for a few weeks before judging it.
 
 **How to read performance:**
 - Judge by **query groups** — impressions + clicks + CTR + presence in SERP features — not a single average-position number. Personalization makes any one position figure per-user and increasingly meaningless.
 - Third-party SEO tools can diverge wildly from reality (their scraped datasets have shrunk dramatically under anti-scraper enforcement), and even Search Console has had data gaps that are **never backfilled**. Cross-check every conclusion against Search Console *and* real traffic; never act on one tool or one chart.
+- **Trust the export, not the screen table.** On a live site (Dec 2026), Search Console's on-screen query table showed positions that differed sharply from the exported CSV for the same queries and date range, and a one-off query set (~300 impressions) appeared once and then vanished entirely — the export never contained it. Treat the CSV export as the source of truth, require a number to repeat across loads before acting on it, and note one-off anomalies without writing content for them.
 - Analytics geography is an IP estimate: VPNs, proxies, and datacenter IPs skew it badly, and some fast in-and-out visits are AI assistants fetching your page to answer someone. **Never block by country on a label alone**; if blocking is unavoidable, work from server logs (request patterns, frequency) and cloud ASNs, sparing verified bots.
 
 ### 3.3 Cannibalization analysis (query-to-URL)
