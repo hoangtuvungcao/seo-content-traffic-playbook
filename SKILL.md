@@ -129,6 +129,29 @@ GEO is not a separate discipline; it is SEO read by machines that answer instead
 - **During a rollout:** freeze template-wide changes. Take a **14-day baseline before** the update. Wait **at least one full week after the rollout completes** before judging impact, then compare the week after against the week before the update *started*.
 - **Calibrate the response to the drop:** a small slip (position 24) needs no aggressive action; a large drop (429) warrants a whole-site self-assessment. After fixing, allow days to months for effects. If the anomaly looks systemic and your own site checks out, use the feedback channel in Search Console — it's for reporting systemic update issues, not per-URL appeals.
 
+### 1.8 Google's spam policies, read in full (official docs, verified 2026-12)
+
+Source: developers.google.com/search/docs/essentials/spam-policies. The clauses that most often decide real cases:
+
+- **Scaled content abuse applies regardless of how the content was made** — AI-generated, translated, synonym-spun, or stitched together. The test is purpose and value: mass production aimed at manipulating rankings with little added value. AI authorship itself is not penalized; templated scale is (see the gate in §2.7).
+- **Link schemes:** buying, selling, or exchanging links; giving products or listings in exchange for a linked post; requiring a link in terms with no nofollow option (badge-for-listing trades); junk directory links; mass footer links; comment links. Legitimate sponsorship uses `rel="nofollow"` or `rel="sponsored"`. This is the official basis for the zero-budget backlink rules in §1.4: never pay, never trade badges, solve the problem first in community comments.
+- **Doorway pages:** near-identical variant pages targeting similar queries with no differentiated substance.
+- **Back-button hijacking** is an official spam policy, and the publisher is responsible for third-party ad code too — audit ad scripts when monetization goes live.
+- **Misleading functionality:** a tool page must actually do what it claims; a claimed tool that leads to ads instead of function is a policy violation, not a growth tactic.
+
+### 1.9 Diagnosing and recovering after a Google update (practitioner case study, 2026-12)
+
+**First principle: not every traffic drop after an update is a penalty.** A wrong diagnosis at the start makes every fix after it wrong. Treat the cause, not the symptom. When impressions/clicks drop abnormally after an update, run this sequence before changing anything site-wide:
+
+1. **Isolate the affected URLs and queries.** Compare Search Console before/after **by URL group** (by section, language, template, content type) — never conclude from whole-site totals.
+2. **Audit the template and the production method.** How were the affected pages made? Look for template fingerprints and variable-swapped production (§2.7).
+3. **Fix duplicate and low-value content** in the affected group: merge, rewrite with depth, or remove — do not patch symptoms page by page at random.
+4. **Add original information, experience, and data** — first-hand runs, measured numbers, real screenshots (§2.4, §2.5).
+5. **Tighten quality control before scaling further.** Slow the publishing cadence if needed; the scaled-content gate stays mandatory.
+6. **Measure recovery by URL group**, over weeks, not days — Search Console data lags 2–3 days and post-update rankings keep moving while the rollout settles (§1.7).
+
+Keep separate judgments separate: an ad-network rejection for "low-value content" is an advertising review outcome, not a search penalty — conflating the two corrupts the diagnosis. A pre-update baseline (§1.7) is what makes step 1 possible; without one, you are guessing.
+
 ---
 
 ## PILLAR 2 — Content writing
@@ -143,7 +166,7 @@ GEO is not a separate discipline; it is SEO read by machines that answer instead
 
 Every substantial post follows this skeleton — and then deliberately *varies* it (§2.5):
 
-1. **TL;DR answer box** at the very top: the conclusion first, 40–60 words, answering the target query outright.
+1. **Answer-first opening paragraph** at the very top: the conclusion first, 40–60 words, answering the target query outright — written as a natural paragraph, **without a "TL;DR:" label or a summary quote box**. An identical label/box on every post is a template fingerprint (worse when the label is in a different language than the post); the answer-first value is in the paragraph itself, which is also what search engines and AI Overviews extract. Vary the opening move between posts: open with the reader's error, a measured result, or a short direct answer. (Rule revised 2026-12; older posts keep their format and are only changed during data-driven repairs.)
 2. **Table of contents.**
 3. **H2s phrased as questions** — the exact questions searchers ask.
 4. **The first sentence under each H2 answers that H2 directly** (a 40–80 word answer block), then evidence, steps, and depth follow.
@@ -193,6 +216,19 @@ AI-written content fails by *pattern*, not by sentence. After drafting, edit the
 - **Mass near-duplicate pages:** churning out use-case pages that differ by a few swapped words (industry, style, city) with no genuinely different data or product behind them is low-value and can trigger spam policies. Only build a variant page when there is real, differentiated substance for it.
 - **Copying AI Overview answers into your content** as "research": AI answers are sometimes wrong about intent, and recycling them dilutes exactly the originality that gets cited.
 - **Chasing raw post count:** more thin posts make the *site-level* quality judgment worse, not better (see §3.1 on site-wide evaluation).
+
+### 2.7 The scaled-content gate: the variable-swap test (mandatory before publishing)
+
+Building a frame, punching holes in it, swapping one variable, and publishing thousands of URLs is easy. The hard part is proving why **each URL deserves to exist**. Content production cost tends toward zero; the cost of creating valuable knowledge does not. Automating a good process scales value; automating a wrong process scales mistakes. (Field observation behind this rule: in one practitioner's tracked set, 6 of 10 sites that plugged AI into auto-publishing suffered severe visibility drops — a small sample, but consistent with the scaled-content policy in §1.8.)
+
+**The test, run on every post before it ships:** if swapping a single variable — a product name, a provider, a port, a version number, a keyword — into an existing post's frame produces the new post nearly intact, it is variable-swapped filler. Do not publish it, unless it contains value that cannot be templated:
+
+- mechanics specific to that exact variable (for example, each payment/webhook provider verifies signatures differently — that difference *is* the article);
+- real errors of that exact version, reproduced and fixed;
+- real screenshots of that exact situation;
+- measured numbers from an actual run.
+
+Series are where this fails first — one post per provider, per version, per city, per use case. Each post in a series must pass the test on its own; it cannot borrow value from its siblings. When the choice is between hitting a publishing quota and passing the gate, **two posts that pass beat three templated ones** — a fixed daily cadence is only safe while every post clears this bar.
 
 ---
 
@@ -305,8 +341,8 @@ The single strongest pattern in organic growth: **one genuinely useful free tool
 ## Appendix — The one-page checklist
 
 **Before writing:** keyword passes the 3-part feasibility test (§1.1) · topic fits a cluster (§2.1) · WHY is a reader problem, not a URL quota (§2.4).
-**While writing:** TL;DR box · question H2s with answer-first blocks · verified steps only · troubleshooting titled by the real error · FAQ · one CTA (§2.2).
-**Before publishing:** 3–5 title variants drafted (§2.3) · WHO–HOW–WHY gate passed (§2.4) · anti-template pass done, ≥2 first-hand details, swap test passed (§2.5) · real screenshots with captions (§2.5).
+**While writing:** answer-first opening paragraph, no TL;DR label/box · question H2s with answer-first blocks · verified steps only · troubleshooting titled by the real error · FAQ · one CTA (§2.2).
+**Before publishing:** 3–5 title variants drafted (§2.3) · WHO–HOW–WHY gate passed (§2.4) · anti-template pass done, ≥2 first-hand details, swap test passed (§2.5) · scaled-content variable-swap gate passed (§2.7) · real screenshots with captions (§2.5).
 **Weekly:** review loop (§3.6) · internal-link pass with change log (§1.3) · striking-distance patches (§1.2) · cannibalization check (§3.3).
 **Monthly-ish:** technical audit (§3.1) · competitor check with date-stamped figures (§3.4) · backlink gap round with a fresh competitor pair (§1.4).
 **Always:** never pay for links or listings · never trade badges · never block legitimate bots · never click your own ads · never publish a number you didn't verify.

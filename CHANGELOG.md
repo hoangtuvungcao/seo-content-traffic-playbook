@@ -2,6 +2,13 @@
 
 All notable changes to the **seo-content-traffic-playbook** skill are recorded here, newest first. The playbook is a living document: lessons earned in live operations are distilled into `SKILL.md` and logged here in the same update.
 
+## [1.2.0] — 2026-12-13
+
+- New §2.7, the scaled-content gate: the variable-swap test every post must pass before publishing — if swapping one variable into an existing frame produces the post nearly intact, it does not ship unless it carries non-templatable value (provider-specific mechanics, real errors of that exact version, real screenshots, measured numbers). Each URL must justify its existence; two posts that pass beat three templated ones.
+- New §1.8: Google's official spam policies read in full (verified 2026-12) — scaled content abuse applies regardless of production method; link schemes including badge-for-listing trades; doorway pages; back-button hijacking with publisher responsibility for third-party ad code; misleading functionality.
+- New §1.9: post-update diagnosis and recovery protocol — not every traffic drop after an update is a penalty; isolate affected URL/query groups, audit template and production method, fix duplicate/low-value content, add original data and experience, tighten quality control before scaling, measure recovery by URL group. Ad-network "low-value content" rejections are not search penalties and must not be conflated in diagnosis.
+- Rule revised in §2.2 (deliberate change, supersedes the TL;DR answer box): keep the answer-first opening paragraph, drop the identical "TL;DR:" label/summary box — a repeated label on every post is a template fingerprint. Vary opening moves between posts; older posts are only changed during data-driven repairs. Appendix checklist updated to match.
+
 ## [1.1.2] — 2026-12-07
 
 - New checks in §3.2 (measured on a live site, Dec 2026): trust the Search Console CSV export over the on-screen table — screen positions can differ sharply from the export, and one-off query sets can appear once and vanish; and fix-validation status is not the indexing outcome — a failed validation can coincide with a large jump in indexed pages, so judge by the actual indexed count.
