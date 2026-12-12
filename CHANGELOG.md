@@ -2,6 +2,10 @@
 
 All notable changes to the **seo-content-traffic-playbook** skill are recorded here, newest first. The playbook is a living document: lessons earned in live operations are distilled into `SKILL.md` and logged here in the same update.
 
+## [1.2.1] — 2026-12-13
+
+- New §2.8: AI content production risk tiers (very high / high / lower) and the seven questions every URL must answer before scaling production. Google sets no limit on posts per day, words per post, or percentage of AI content; purpose, quality, and real value are the variables that matter, and automation does not replace quality-control responsibility.
+
 ## [1.2.0] — 2026-12-13
 
 - New §2.7, the scaled-content gate: the variable-swap test every post must pass before publishing — if swapping one variable into an existing frame produces the post nearly intact, it does not ship unless it carries non-templatable value (provider-specific mechanics, real errors of that exact version, real screenshots, measured numbers). Each URL must justify its existence; two posts that pass beat three templated ones.

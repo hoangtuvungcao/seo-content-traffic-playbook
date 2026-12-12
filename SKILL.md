@@ -230,6 +230,28 @@ Building a frame, punching holes in it, swapping one variable, and publishing th
 
 Series are where this fails first — one post per provider, per version, per city, per use case. Each post in a series must pass the test on its own; it cannot borrow value from its siblings. When the choice is between hitting a publishing quota and passing the gate, **two posts that pass beat three templated ones** — a fixed daily cadence is only safe while every post clears this bar.
 
+### 2.8 AI content production: risk tiers and the seven questions before scaling
+
+Google does not ban AI-written content; it acts on scaled content abuse — many pages created mainly to manipulate rankings rather than help users, whether made by AI, humans, or both (§1.8). A qualitative risk classification of production methods (practitioner framework, 2026-12; not an official Google scale):
+
+- **Very high risk:** AI autonomously researches keywords, writes, and publishes at scale with no quality control.
+- **High risk:** AI summarizing or rewriting competitors' content without adding new value; hole-punched templates with swapped variables generating thousands of barely-different URLs; humans mass-producing pages purely to cover keywords.
+- **Lower risk:** AI producing drafts that an expert verifies, edits, and enriches with domain knowledge; AI turning original data, first-hand experience, and specialist resources into useful content.
+
+Stay in the lower tier by construction: inputs are real runs, real measurements, real screenshots, and a verification gate stands before publishing. Automation never replaces quality-control responsibility — it only makes the gate more important.
+
+**Seven questions every URL must answer before you scale production:**
+
+1. Why does this URL need to exist?
+2. Which specific user need does it solve?
+3. What value does it add over what already exists on the internet?
+4. Where does its input data come from, and is that source trustworthy?
+5. By what method was the content verified?
+6. Does it duplicate the purpose of an existing URL?
+7. Can the system detect, block, and remediate substandard content before or after publishing?
+
+If a URL cannot answer these, do not scale — fix the process first. Note what Google does **not** regulate: there is no official limit on posts per day, words per post, or percentage of AI content, and many URLs do not automatically mean spam. The variables that matter are production purpose, quality, and real value; a fixed publishing cadence is not itself the risk — whether each post passes the gate is. Likewise, an AI-using site losing traffic is not automatically a spam action: check crawling, indexing, ranking, manual actions, site change history, and the affected URL groups before concluding (§1.9).
+
 ---
 
 ## PILLAR 3 — Website analysis & audit
