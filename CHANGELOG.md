@@ -2,6 +2,12 @@
 
 All notable changes to the **seo-content-traffic-playbook** skill are recorded here, newest first. The playbook is a living document: lessons earned in live operations are distilled into `SKILL.md` and logged here in the same update.
 
+## [1.3.0] — 2026-12-14
+
+- Striking-distance prioritization by starting position (§1.2): patch positions 11–13 first, 17–20 last; only ~13.6% of 11–20 queries reach the top 10 within a month (6,721-query study), momentum is a negative signal, and top 5 — not page 1 — is the click-worthy target.
+- Reading Search Console on a new property (§3.2): the on-screen table can change query/page sets wholesale between loads and restate per-day figures while cumulative totals hold; trust the CSV export, never compare day-vs-day across snapshots, and require striking-distance queries to repeat across two consistent reads.
+- Generative-AI reporting limits (§3.2): the report counts links in AI answers, not brand mentions; no competitor data; query-group/impression-share views need >100-impression groups. Measure unlinked mentions with a fixed, repeated question set.
+
 ## [1.2.1] — 2026-12-13
 
 - New §2.8: AI content production risk tiers (very high / high / lower) and the seven questions every URL must answer before scaling production. Google sets no limit on posts per day, words per post, or percentage of AI content; purpose, quality, and real value are the variables that matter, and automation does not replace quality-control responsibility.

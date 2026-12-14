@@ -49,6 +49,8 @@ For a page already ranking ~8–20:
 3. **Add only that piece** plus **2–3 internal links** from related pages.
 4. Do **not** rewrite the whole article. Expect movement in **2–4 weeks**.
 
+**Prioritize by starting position, and aim past page 1.** In a study of 6,721 queries (Dec 2026), only 13.6% of queries at positions 11–20 reached the top 10 within a month; starting at 11–13 succeeded 22.4% of the time vs 5.1% from 17–20, and queries that had just jumped up were *less* likely to break in than ones that had just slipped. Patch 11–13 first, 17–20 last, don't chase momentum, and treat top 5 — not page 1 — as the click-worthy target; positions 11–15 earn roughly the same clicks per 100 impressions as 6–10.
+
 Full rewrites are reserved for thin pages with no rankings at all. Never mass-edit titles across the site; retitle only when Search Console shows high impressions with low CTR for that page.
 
 ### 1.3 Internal linking program (weekly pass)
@@ -291,6 +293,8 @@ Run this audit on a recurring cadence and after any rebuild, migration, or traff
 - Judge by **query groups** — impressions + clicks + CTR + presence in SERP features — not a single average-position number. Personalization makes any one position figure per-user and increasingly meaningless.
 - Third-party SEO tools can diverge wildly from reality (their scraped datasets have shrunk dramatically under anti-scraper enforcement), and even Search Console has had data gaps that are **never backfilled**. Cross-check every conclusion against Search Console *and* real traffic; never act on one tool or one chart.
 - **Trust the export, not the screen table.** On a live site (Dec 2026), Search Console's on-screen query table showed positions that differed sharply from the exported CSV for the same queries and date range, and a one-off query set (~300 impressions) appeared once and then vanished entirely — the export never contained it. Treat the CSV export as the source of truth, require a number to repeat across loads before acting on it, and note one-off anomalies without writing content for them.
+- **On a new property, the screen table can rewrite history between loads.** Observed Dec 2026: the on-screen query/page sets changed wholesale three loads in a row (including a phantom query cluster absent from the same-day CSV export), and per-day figures were restated between snapshots while cumulative totals stayed consistent. Never compare day-vs-day across snapshots, never finalize a patch list from one screen load, and require a striking-distance query to repeat across at least two consistent reads (CSV first).
+- **The generative-AI report counts links, not mentions.** Impressions there mean a link to your site appeared in an AI answer; a brand mention without a link is invisible, there is no competitor data, and query-group/impression-share views only appear for groups above ~100 impressions. Measure unlinked brand mentions with a fixed question set asked repeatedly, and don't wait for query-group data at small scale.
 - Analytics geography is an IP estimate: VPNs, proxies, and datacenter IPs skew it badly, and some fast in-and-out visits are AI assistants fetching your page to answer someone. **Never block by country on a label alone**; if blocking is unavoidable, work from server logs (request patterns, frequency) and cloud ASNs, sparing verified bots.
 
 ### 3.3 Cannibalization analysis (query-to-URL)
